@@ -1,20 +1,20 @@
 {
-  "name": "socid_extractor",
-  "package": "socid-extractor",
-  "version": "1.0.0",
-  "title": "مكتبة socid_extractor — مكتبة socid_extractor للغة APL للغة APL",
-  "description": "مكتبة socid_extractor للغة APL. كلمات عربية للغة APL تلف حزمة socid_extractor.",
-  "entry": "socid_extractor_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "socid-extractor"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "socid_extractor"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-socid_extractor"
+ "name": "socid_extractor",
+ "package": "socid-extractor",
+ "version": "1.0.0",
+ "title": "مكتبة socid_extractor للغة APL",
+ "description": "مكتبة socid_extractor للغة APL. كلمات عربية للغة APL تلف حزمة socid_extractor.",
+ "entry": "socid_extractor_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "socid-extractor"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "socid_extractor"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-socid_extractor"
 }
