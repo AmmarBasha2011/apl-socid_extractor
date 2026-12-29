@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة socid_extractor للغة APL
 
 مكتبة socid_extractor للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `socid_extractor`.
